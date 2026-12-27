@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f45b16">
+  <title>ShopeeLink - Discover More, Shop Smarter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="index.html">Shoope<span>Link.</span></a>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="#kategori">Kategori</a>
+    <a href="#produk">Produk</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">DISCOVER MORE, SHOP SMARTER.</p>
+    <h1>Temukan Produk <span>Pilihan Terbaik.</span></h1>
+    <p>Berbagai rekomendasi menarik untuk kebutuhan sehari-hari, dalam satu tempat.</p>
+    <a href="#produk" class="btn">Jelajahi Produk →</a>
+  </div>
+  <div class="hero-decoration">
+    <div class="shopping-bag">🛍️</div>
+    <div class="floating">SMART SHOPPING ✨</div>
+  </div>
+</section>
+
+<section id="kategori" class="section">
+  <h2>Jelajahi Kategori</h2>
+  <div class="categories">
+    <button onclick="filterProducts('Semua')">Semua</button>
+    <button onclick="filterProducts('Elektronik')">Elektronik</button>
+    <button onclick="filterProducts('Fashion')">Fashion</button>
+    <button onclick="filterProducts('Rumah Tangga')">Rumah Tangga</button>
+    <button onclick="filterProducts('Kecantikan')">Kecantikan</button>
+    <button onclick="filterProducts('Lainnya')">Lainnya</button>
+  </div>
+</section>
+
+<section id="produk" class="section">
+  <div class="section-title">
+    <div>
+      <p class="eyebrow">PILIHAN UNTUKMU</p>
+      <h2>Produk Pilihan</h2>
+    </div>
+    <input id="search" type="search" placeholder="Cari produk...">
+  </div>
+  <div id="productGrid" class="products">
+    <div class="empty">
+      <div>🛍️</div>
+      <h3>Katalog Sedang Disiapkan</h3>
+      <p>Produk pilihan akan segera hadir di ShopeeLink.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#">Shoope<span>Link.</span></a>
+  <p>Discover More, Shop Smarter.</p>
+  <small>ShopeeLink merupakan katalog rekomendasi produk affiliate.</small>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
